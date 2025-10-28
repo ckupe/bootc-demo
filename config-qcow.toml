@@ -1,0 +1,5 @@
+[[customizations.user]]
+name = "che-admin"
+password = "redhat123!"
+key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDrodUHCg1+1tPKTzfriyC2qRAASJDsISjmZQUlxafBKKkV4l5P2tM3jKf63RKUfE63n8vX11nMsJpA68EENsi6CatsFeeRIyIAjuyeCGtCH4ehiSFNicWJFcdsB96g0bZwAeFdIr3APVqpGgAnMaTviHnXUZJw6+VOs/Pz3iPN/Ioi2MdKMZPJsYB3YC0szj7ckMBcXa7XIhcsCOcMY0b3FYXeuziSex5O+lPhc2czoMXxAqP75DFl2xgef5aXAhwlcMkHiD3Iw/2+kP8DWTETnMsTKQ+sjW4Ou76SC+jtY9Re6CQXoFia2mchiX3fkXBcTQIyK2pxmzd8JMovxifH ckuperst@ckuperst-thinkpadt14gen5.rmtuswa.csb"
+groups = ["wheel"]

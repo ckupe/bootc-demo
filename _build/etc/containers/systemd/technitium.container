@@ -1,0 +1,14 @@
+[Unit]
+Description=Technitium - ASP .NET Core DNS Server
+
+[Container]
+Image=docker.io/technitium/dns-server@sha256:62a4e0d0e8b0d73d0d46a0c4eeb6a628610440f2fe3f1566217fe2cf4fba1bed
+PublishPort=5380:5380/tcp
+PublishPort=53:53
+Volume=dns:/etc/dns
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

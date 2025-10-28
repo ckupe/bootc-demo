@@ -1,0 +1,19 @@
+[customizations.installer.kickstart]
+contents = """
+# Basic setup
+text --non-interactive
+network --bootproto=dhcp --device=link --activate
+zerombr
+# Basic partitioning
+clearpart --all --initlabel --disklabel=gpt
+autopart --noswap --type=lvm
+
+firewall --disabled
+services --enabled=sshd
+
+rootpw --iscrypted locked
+%post
+systemctl enable --now cockpit.socket
+%end
+reboot
+"""

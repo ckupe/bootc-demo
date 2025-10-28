@@ -1,0 +1,11 @@
+[Unit]
+Description=Enable and start Cockpit Socket
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl enable --now cockpit.socket
+
+[Install]
+WantedBy=default.target
+
